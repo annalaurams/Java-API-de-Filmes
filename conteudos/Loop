@@ -1,0 +1,28 @@
+public static class Loop{
+    public static void main(String[] args) {
+        Scanner leiitura = new Scanner(System.in);
+        System.out.println("Digite o nome do filme: ");
+        string filme = leitura.nextLine(); // vê o que digitou e guarda na variável filme
+        System.out.println("O filme é: " + filme);
+        System.out.println("Digite o ano de lançamento: ");
+        int anoDeLancamento = leitura.nextInt(); // poderia ser nexDouble etc
+
+        double mediaAvaliacao = 0;
+        double nota = 0;
+
+        for(int i = 0; i < 10; i++){
+            System.out.println("Digite a nota para o filme: ");
+            nota = leitura.nextDouble();
+            mediaAvaliacao += nota;
+        }
+        mediaAvaliacao /= 10;
+        System.out.println("A média de avaliações é: " + mediaAvaliacao);
+
+        while(mediaAvaliacao < 7){
+            System.out.println("O filme precisa de mais avaliações, digite uma nova nota: ");
+            nota = leitura.nextDouble();
+            mediaAvaliacao += nota;
+            mediaAvaliacao /= 2;
+        }
+    }
+}
